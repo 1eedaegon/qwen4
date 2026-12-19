@@ -1,0 +1,270 @@
+{
+  "probe": [
+    {
+      "warmup_seconds": [
+        4.60147230909206,
+        3.997606363845989
+      ],
+      "measured_seconds": [
+        3.0942504508420825,
+        5.355971073033288,
+        5.901713066967204
+      ],
+      "median_tps": 47.79712147605337,
+      "median_ttft_s": 0.2062674919143319
+    },
+    {
+      "warmup_seconds": [
+        3.3647115770727396,
+        3.1798454420641065
+      ],
+      "measured_seconds": [
+        2.7236063161399215,
+        2.5507159049157053,
+        3.5044176049996167
+      ],
+      "median_tps": 93.99302626189399,
+      "median_ttft_s": 0.18122687796130776
+    },
+    {
+      "warmup_seconds": [
+        3.4698166081216186,
+        3.119061378063634
+      ],
+      "measured_seconds": [
+        2.9904149998910725,
+        4.321239207172766,
+        3.920503542991355
+      ],
+      "median_tps": 65.29773463861514,
+      "median_ttft_s": 0.18334197206422687
+    }
+  ],
+  "sgbench": {
+    "sg1": {
+      "valid": true,
+      "requests": 10,
+      "completion_tokens": 7616,
+      "wall_s": 104.5676604944747,
+      "aggregate_tps": 72.83322553058768,
+      "length_requests": 8,
+      "reasoning_only_requests": 6,
+      "complete_answers": 2,
+      "no_final_text": 6
+    },
+    "sgoff1": {
+      "valid": true,
+      "requests": 10,
+      "completion_tokens": 7129,
+      "wall_s": 64.9193883521948,
+      "aggregate_tps": 109.8131110127593,
+      "length_requests": 4,
+      "reasoning_only_requests": 0,
+      "complete_answers": 6,
+      "no_final_text": 0
+    },
+    "sg2": {
+      "valid": true,
+      "requests": 20,
+      "completion_tokens": 8677,
+      "wall_s": 75.90759566891938,
+      "aggregate_tps": 114.31003608447614,
+      "length_requests": 13,
+      "reasoning_only_requests": 9,
+      "complete_answers": 7,
+      "no_final_text": 9
+    },
+    "sgoff2": {
+      "valid": true,
+      "requests": 20,
+      "completion_tokens": 7166,
+      "wall_s": 48.14489171258174,
+      "aggregate_tps": 148.84237444711718,
+      "length_requests": 12,
+      "reasoning_only_requests": 0,
+      "complete_answers": 8,
+      "no_final_text": 0
+    },
+    "sg4": {
+      "valid": true,
+      "requests": 40,
+      "completion_tokens": 17667,
+      "wall_s": 94.75572509225458,
+      "aggregate_tps": 186.44783713912096,
+      "length_requests": 26,
+      "reasoning_only_requests": 17,
+      "complete_answers": 14,
+      "no_final_text": 17
+    },
+    "sgoff4": {
+      "valid": true,
+      "requests": 40,
+      "completion_tokens": 13908,
+      "wall_s": 61.2262473013252,
+      "aggregate_tps": 227.15747923520001,
+      "length_requests": 22,
+      "reasoning_only_requests": 0,
+      "complete_answers": 18,
+      "no_final_text": 0
+    }
+  },
+  "long": {
+    "32": {
+      "elapsed_s": 9.073092281119898,
+      "ttft_generation_s": 7.104006453184411,
+      "e2e_tps": 14.107648862599342,
+      "decode_chunk_estimate_tps": 64.51926171906479,
+      "cached_tokens": 0
+    },
+    "64": {
+      "elapsed_s": 23.793000255012885,
+      "ttft_generation_s": 21.691368045983836,
+      "e2e_tps": 5.379733477413468,
+      "decode_chunk_estimate_tps": 60.45216404897071,
+      "cached_tokens": 0
+    },
+    "128": {
+      "elapsed_s": 40.33026490802877,
+      "ttft_generation_s": 38.193578967126086,
+      "e2e_tps": 3.1737951707457874,
+      "decode_chunk_estimate_tps": 59.45330430210297,
+      "cached_tokens": 0
+    }
+  },
+  "llama_benchy": {
+    "0": {
+      "pp_throughput": {
+        "mean": 4386.425609830759,
+        "std": 15.638423052972536,
+        "values": [
+          4372.550600863101,
+          4408.2779897075025,
+          4378.448238921673
+        ]
+      },
+      "tg_throughput": {
+        "mean": 30.738619005319332,
+        "std": 2.3783384922108195,
+        "values": [
+          33.00463545706659,
+          27.4530267379724,
+          31.758194820918995
+        ]
+      },
+      "e2e_ttft": {
+        "mean": 469.433839355285,
+        "std": 1.6354072325396982,
+        "values": [
+          470.9451871458441,
+          467.162017012015,
+          470.1943139079958
+        ]
+      }
+    },
+    "32768": {
+      "pp_throughput": {
+        "mean": 4531.633295962171,
+        "std": 7.287036970565304,
+        "values": [
+          4541.492126460616,
+          4524.105042969308,
+          4529.302718456589
+        ]
+      },
+      "tg_throughput": {
+        "mean": 45.67687462771075,
+        "std": 9.715705850670371,
+        "values": [
+          57.04219980202161,
+          33.307325767650894,
+          46.68109831345976
+        ]
+      },
+      "e2e_ttft": {
+        "mean": 7685.501639731228,
+        "std": 12.365640270187045,
+        "values": [
+          7668.77450607717,
+          7698.282880010083,
+          7689.447533106431
+        ]
+      }
+    },
+    "65536": {
+      "pp_throughput": {
+        "mean": 4419.366304464215,
+        "std": 4.483560960354065,
+        "values": [
+          4415.099774280681,
+          4425.561714121672,
+          4417.437424990292
+        ]
+      },
+      "tg_throughput": {
+        "mean": 44.02572258756528,
+        "std": 10.42462573504318,
+        "values": [
+          52.930595239088134,
+          49.74858305692031,
+          29.397989466687402
+        ]
+      },
+      "e2e_ttft": {
+        "mean": 15295.256953220814,
+        "std": 15.578492807718401,
+        "values": [
+          15310.072797816247,
+          15273.728045867756,
+          15301.97001597844
+        ]
+      }
+    },
+    "131072": {
+      "pp_throughput": {
+        "mean": 4200.596482381518,
+        "std": 1.311567657113709,
+        "values": [
+          4199.991462825262,
+          4199.380513288805,
+          4202.417471030487
+        ]
+      },
+      "tg_throughput": {
+        "mean": 48.559212061016474,
+        "std": 2.293306470640345,
+        "values": [
+          49.8990740368275,
+          50.44710422312606,
+          45.33145792309587
+        ]
+      },
+      "e2e_ttft": {
+        "mean": 31693.33603302948,
+        "std": 9.897931581269832,
+        "values": [
+          31697.917620185763,
+          31702.499948907644,
+          31679.59052999504
+        ]
+      }
+    }
+  },
+  "tool_eval": {
+    "points": 152,
+    "max": 176,
+    "score": 86,
+    "pass": 71,
+    "partial": 10,
+    "fail": 7,
+    "hard": {
+      "category": "P",
+      "label": "Hard Mode",
+      "earned": 27,
+      "max": 38,
+      "percent": 71,
+      "pass_count": 13,
+      "partial_count": 1,
+      "fail_count": 5
+    }
+  }
+}

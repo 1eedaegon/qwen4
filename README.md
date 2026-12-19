@@ -2,6 +2,19 @@
 
 I’m testing how input length and speculative decoding affect response time and coding accuracy on a single Thor. The first measurements come from [the December 7 comparison](https://github.com/1eedaegon/qwen3.8-vs-glm5.3/tree/b0a7e9c1782e8311910848a28fa342b4667fb556). See [CONTEXT.md](CONTEXT.md) for the setup, open questions and next run.
 
+## December 20, 2026
+
+Qwen4 DFlash2 processed 131,072 input tokens on one Thor. The first token took 38.19 seconds and the full 128-token reply took 40.33 seconds. Tool Eval scored **86/100** across 88 scenarios, including 27/38 points on Hard Mode.
+
+| sgbench setting | C1 tok/s | C2 tok/s | C4 tok/s | Completed replies |
+|---|---:|---:|---:|---:|
+| Server default | 72.83 | 114.31 | 186.45 | 23/70 |
+| Thinking off | 109.81 | 148.84 | 227.16 | 32/70 |
+
+The default run spent the entire output budget on reasoning in 32 requests. With thinking off, all 70 returned text, but 38 still hit the cap. The two runs used separate server starts. The same fixed probe varied across starts, so the speed difference cannot be attributed to thinking alone.
+
+See [Thor results](docs/THOR-RESULTS.md) for llama-benchy, response times and restart variation, or [the protocol](docs/THOR-COMPARISON-PLAN.md) for settings and prompt sources.
+
 ## December 7, 2026
 
 Qwen4 with DFlash2 finished the three local coding tasks in 28.17–29.61 seconds. Qwen3.8 took 38.52–38.93 seconds and solved seven more problems on HumanEval+.
