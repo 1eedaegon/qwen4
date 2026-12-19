@@ -1,0 +1,36 @@
+{
+  "tests": {
+    "passed": 114,
+    "coverage_percent": 95.47945205479452,
+    "covered_lines": 697,
+    "statements": 730
+  },
+  "source_sha256": {
+    "thorbench/accuracy_generate.py": "493720a58090490b7eb4e9bfa348bc8d0eadfa4e28a426dbd126c65010984990",
+    "thorbench/public_code_eval.py": "af1ba0330b7792446483e2d40b9539eff9a47278724dd9b536d7241f44b26d72",
+    "thorbench/accuracy_report.py": "f6bf04a0bca3f0d98c7c4bda5177d1bd1c996891ff6074017f7b4be5381d321a",
+    "tests/test_accuracy_generate.py": "a8f48f658306b53df9a08908f180a687a3f17c3812ebfe18557b3ede0cce9fb1",
+    "tests/test_public_code_eval.py": "2ff2468dc166660854acbf827d7e422c4cf457d9fb4bcb0b26c08f9120deaf46",
+    "tests/test_accuracy_report.py": "3a94942349b6845c57e9a3d4f7ca1e975d10a71f52f3ac4c487b28a431bf9ef1"
+  },
+  "artifacts_sha256": {
+    "scores.svg": "6f41db4466111d33866460b5cc267ec3ed7d05e5eb3451ffa9339026ad5db1ac",
+    "generation.svg": "303226d1e0a86269632b3ac805f8b7bf780cdda11179d43be065031205b360ee",
+    "scores.png": "f81a1c323aa92224e52295fa6dba08637d3eba0e08b4d62ee01ee0009d7cc138",
+    "summary.json": "407eaec9017f5b62b59953cdf169ddc8223ef3d44ac9922a02842a2c4b7faa65",
+    "paired.svg": "e1999f1db77f522bc152de7a02d078cf075b6e754d10098dfb4338c51f303cb4",
+    "paired.png": "49df4ffb23a20922be17c3c2f05b4af5e6c3250958a797f9697a859c4931adb3",
+    "generation.png": "1a54a824a0a1395a6bd34f4fcd63dc196274d3dd83c45e9fae444a1fa4453578"
+  },
+  "canonical": {
+    "base_passed": 164,
+    "plus_passed": 164,
+    "negative_controls_passed": true,
+    "python_version": "3.11.18"
+  },
+  "markdown_to_sanitize_control": {
+    "base_passed": 164,
+    "plus_passed": 164
+  },
+  "scope": "Generator, CPU evaluator and report tests plus actual complete 4 x 164 generation/evaluation. No claim of general model accuracy or speculative numerical equivalence."
+}

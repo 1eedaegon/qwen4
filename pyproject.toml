@@ -1,0 +1,30 @@
+[project]
+name = "qwen4-thor"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["httpx==0.28.1", "matplotlib>=3.10,<4", "tokenizers"]
+
+[project.optional-dependencies]
+test = ["pytest>=8", "pytest-cov"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["thorbench*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.coverage.run]
+source = [
+    "thorbench.qwen4_bench",
+    "thorbench.qwen4_report",
+    "thorbench.accuracy_generate",
+    "thorbench.accuracy_report",
+    "thorbench.public_code_eval",
+]
+
+[tool.coverage.report]
+fail_under = 80

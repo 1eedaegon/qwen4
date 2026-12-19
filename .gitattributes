@@ -1,0 +1,3 @@
+# Preserve the bytes of exported plots.
+*.svg -text -whitespace
+*.png binary

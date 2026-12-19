@@ -1,0 +1,48 @@
+# Qwen4-35B-A3B on Jetson AGX Thor
+
+I’m testing how input length and speculative decoding affect response time and coding accuracy on a single Thor. The first measurements come from [the December 7 comparison](https://github.com/1eedaegon/qwen3.8-vs-glm5.3/tree/b0a7e9c1782e8311910848a28fa342b4667fb556). See [CONTEXT.md](CONTEXT.md) for the setup, open questions and next run.
+
+## December 7, 2026
+
+Qwen4 with DFlash2 finished the three local coding tasks in 28.17–29.61 seconds. Qwen3.8 took 38.52–38.93 seconds and solved seven more problems on HumanEval+.
+
+| Configuration | 512 input | 4,096 input | 16,384 input | HumanEval+ | Generation time for 164 answers |
+|---|---:|---:|---:|---:|---:|
+| Qwen4 without drafting | 34.59 | 30.82 | 25.26 | 144/164 | 1,538.18 s |
+| Qwen4 MTP | 41.82 | 37.20 | 26.88 | 141/164 | 956.59 s |
+| Qwen4 DFlash2, block 8 | 88.51 | 52.18 | 31.79 | 146/164 | 473.54 s |
+| Qwen3.8 MTP3 | 51.00 | 43.68 | 28.06 | 153/164 | 655.76 s |
+
+The three input columns show end-to-end tokens per second, including the wait for the first token. Each request generated 256 tokens. The server context limit was 32,768 tokens. HumanEval+ used one attempt per problem with thinking disabled and a 2,048-token output cap.
+
+![Latency and throughput by input length](docs/analysis-assets/20261207-qwen4/fixed.png)
+
+- [Performance study](docs/QWEN4-BENCHMARK-RESULTS.md) and [test plan](docs/QWEN4-BENCHMARK-PLAN.md)
+- [HumanEval+ results](docs/QWEN4-ACCURACY-RESULTS.md) and [scoring protocol](docs/QWEN4-ACCURACY-PLAN.md)
+
+## Run the checks
+
+From the repository root on Thor, run `nix develop --command python -m pytest -q --cov`. For a Python environment without Nix, use a virtual environment with Python 3.11 or later.
+
+```sh
+python -m venv .venv
+. .venv/bin/activate
+python -m pip install -e '.[test]'
+python -m pytest -q --cov
+```
+
+Coverage measures the five benchmark and evaluation modules listed in [pyproject.toml](pyproject.toml). The tests use fixtures and require no model server.
+
+## Measure an existing server
+
+Start a compatible server separately. The example assumes Qwen4 with DFlash2 is already serving `qwen` on loopback and supports `/tokenize` and streaming `/v1/completions`. The variant label records your configuration. It does not change the server.
+
+```sh
+python -m thorbench.qwen4_bench \
+  --url http://127.0.0.1:18284 --model qwen \
+  --key-file "$HOME/.config/qwen4/api-key" \
+  --variant qwen4-sglang-nvfp4-dflash2 \
+  --mode fixed --out "runs/fixed-$(date -u +%Y%m%dT%H%M%SZ)"
+```
+
+Omit `--key-file` for a server without authentication. Coding tasks require the pinned Docker sandbox. The archived reports include commands from the original machine. Its launch scripts, weights, raw responses, credentials and EvalPlus environment are outside this repository.

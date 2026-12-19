@@ -1,0 +1,4651 @@
+{
+  "schema": "thorbench.accuracy-report.v1",
+  "calibration": {
+    "passed": true,
+    "base_passed": 164,
+    "plus_passed": 164,
+    "negative_controls_passed": true,
+    "sandbox_image": "python@sha256:0c62af2243181e03e0725d7e69b09e5509fdf843d7d84d88b53b4617945ab02a",
+    "python_version": "3.11.18",
+    "gate_sha256": "1c377b57f28c48a4285e195821e79b01c8d18cc9fd8cbb12c955f125971ac684",
+    "summary_sha256": "bbc6b5a531b82c5bbe678a16cfb008f0a8544c8c82a4f7fe4c668bd54ba4eee7",
+    "identity_sha256": "bbc5bfb3e2ca1ef94e011e1a64526e55ed2738e9f5c870e85f018c836adaa261",
+    "plan_sha256": "c40d2cd77a86cec84013fbc017070a270b9b295a2e842d8b36ebb6e6627710b8"
+  },
+  "generation_contract": {
+    "dataset_total": 164,
+    "concurrency": 1,
+    "seed": 20261104,
+    "max_output_tokens": 2048,
+    "request_timeout_seconds": 600,
+    "run_timeout_seconds": 14400,
+    "memory_floor_bytes": 8589934592,
+    "temperature": 0,
+    "thinking": false,
+    "source_sha256": {
+      "accuracy_generate.py": "493720a58090490b7eb4e9bfa348bc8d0eadfa4e28a426dbd126c65010984990",
+      "aligned_bench.py": "14866c6406d9653400b94af9438e30e670b25c0355a7b3f8b7ed9e1d446a6918",
+      "client.py": "05cff20934a6438db162abbd9d16de03b9760179f451d774549610a154b613f4",
+      "qwen4_bench.py": "1b9676ff5c3c95bbcff1db4ae356987637d0bfa01141cd0939bf9f09b34badb4",
+      "records.py": "998bd524033998a31cd468417edbcb194d1cfa8877c13fb77dd7708a52e06de9"
+    },
+    "dataset_sha256": "42526ec0e7d5f3ee0b06d6ced98f8c8bae3d76519151bfb3d36f79010645bd7f",
+    "prompt_source": "https://github.com/evalplus/evalplus/blob/26d6d00bb1fd0fa37f39c99d5290da67891d1c5e/evalplus/codegen.py#L222"
+  },
+  "evaluation_contract": {
+    "task_count": 164,
+    "cpu": 1,
+    "memory_bytes": 4294967296,
+    "upstream_default_task_timeout_s": 60,
+    "min_time_limit_s": 4,
+    "gt_time_limit_factor": 4,
+    "sandbox_image": "python@sha256:0c62af2243181e03e0725d7e69b09e5509fdf843d7d84d88b53b4617945ab02a",
+    "timeout_s": 3600,
+    "evalplus_revision": "26d6d00bb1fd0fa37f39c99d5290da67891d1c5e",
+    "dataset_sha256": "42526ec0e7d5f3ee0b06d6ced98f8c8bae3d76519151bfb3d36f79010645bd7f",
+    "expected_python_series": "3.11",
+    "vendor_manifest_sha256": "140e97636cb1f1d209249eccac11fbdd58a1a1ae8fdb7f4aa71847bb65f82911",
+    "deps_manifest_sha256": "b463d700aa4fe446d339c8e3a457254a1570dfe518222110d7e09f22d5b692f7",
+    "worker_source_sha256": "af1ba0330b7792446483e2d40b9539eff9a47278724dd9b536d7241f44b26d72",
+    "python_version": "3.11.18"
+  },
+  "runs": [
+    {
+      "run": "baseline",
+      "label": "Qwen3.8 MTP3",
+      "scores": {
+        "base164": {
+          "passed": 158,
+          "total": 164,
+          "pass_at_1": 0.9634146341463414
+        },
+        "plus164": {
+          "passed": 153,
+          "total": 164,
+          "pass_at_1": 0.9329268292682927
+        },
+        "plus163": {
+          "passed": 153,
+          "total": 163,
+          "pass_at_1": 0.9386503067484663
+        }
+      },
+      "tasks": [
+        {
+          "task_id": "HumanEval/0",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/1",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/2",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/3",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/4",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/5",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/6",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/7",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/8",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/9",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/10",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/11",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/12",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/13",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/14",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/15",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/16",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/17",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/18",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/19",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/20",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/21",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/22",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/23",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/24",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/25",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/26",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/27",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/28",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/29",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/30",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/31",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/32",
+          "base_passed": true,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/33",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/34",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/35",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/36",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/37",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/38",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/39",
+          "base_passed": true,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/40",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/41",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/42",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/43",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/44",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/45",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/46",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/47",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/48",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/49",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/50",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/51",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/52",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/53",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/54",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/55",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/56",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/57",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/58",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/59",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/60",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/61",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/62",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/63",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/64",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/65",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/66",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/67",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/68",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/69",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/70",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/71",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/72",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/73",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/74",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/75",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/76",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/77",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/78",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/79",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/80",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/81",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/82",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/83",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/84",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/85",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/86",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/87",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/88",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/89",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/90",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/91",
+          "base_passed": true,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/92",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/93",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/94",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/95",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/96",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/97",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/98",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/99",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/100",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/101",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/102",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/103",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/104",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/105",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/106",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/107",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/108",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/109",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/110",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/111",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/112",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/113",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/114",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/115",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/116",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/117",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/118",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/119",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/120",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/121",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/122",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/123",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/124",
+          "base_passed": true,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/125",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/126",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/127",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/128",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/129",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/130",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/131",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/132",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/133",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/134",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/135",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/136",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/137",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/138",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/139",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/140",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/141",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/142",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/143",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/144",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/145",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/146",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/147",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/148",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/149",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/150",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/151",
+          "base_passed": true,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/152",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/153",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/154",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/155",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/156",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/157",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/158",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/159",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/160",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/161",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/162",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/163",
+          "base_passed": false,
+          "plus_passed": false
+        }
+      ],
+      "server": {
+        "image_id": "sha256:a0dfdeea1d42d4201c82d9bb44f2f4bb1ac2ef5aea196e9e0d1007a2834d2f70",
+        "image_reference": "vllm/vllm-openai@sha256:d825baf9ce4b1b6bfc5ecc7b79880c7e6748c65a72d697ce3d47607aafa84c6e",
+        "model_revision": "b9ce18a6887e18c089fdea8509a33e63429a3300",
+        "started_at": "2026-12-07T04:48:19.994325242Z",
+        "server_startup_id": "1414aab0eebac6113567c95c52e785d37de0809d0feed8a0dbcf5cd11f9d9124:2026-12-07T04:48:19.994325242Z",
+        "sidecar_sha256": "964ccbffd506c74979fbb9e91a3672b65ff1b3d5b0ba19ae7c5521021b045d79",
+        "bootstrap_sha256": "1a22fc8adcc009daa79ea2fbcc89a563a8a54b397e6818db62081daafbf423cd"
+      },
+      "generation": {
+        "elapsed_s": 655.7561774976784,
+        "prompt_tokens": 28863,
+        "completion_tokens": 43712,
+        "flags": {
+          "empty": 0,
+          "truncated": 1,
+          "reasoning_leak": 0
+        }
+      },
+      "provenance": {
+        "generation": {
+          "summary_sha256": "26aeea147a608f5a432a1c44f325b5c083ad5b8b0396563ee1939daf67562317",
+          "identity_sha256": "0eabd5c575b555d159e3ca07bac198497e19db4190e3ac6df9d6f00dc76b0021",
+          "samples_sha256": "007650ffb9d53837033e55408b053339739c1d2be5a2bb3167e18a7a1e036864",
+          "request_set_sha256": "ab953a7a28dc6ce27e766190407e681aa0ddbd89b7e936f38bf46dcb4372766f",
+          "prompt_set_sha256": "3248f1f5250c10b66579578d6b8cf8d3125f43be29a5bbaf0905e4e8d115f607"
+        },
+        "evaluation": {
+          "summary_sha256": "287593d90c78d749cc4fd9d31222b9f7573e2b1a5b8876a4fa29f0110c9594f0",
+          "identity_sha256": "4c1133ea5bdd1c4cee92c28c611679ef7ba29532ec636ad99322725cc99ee779",
+          "worker_sha256": "7b4c14447703e05a2aa62b59ed9e9677b7d632b0952ff5d5f1d187d76cb2eb5a"
+        }
+      }
+    },
+    {
+      "run": "qwen4-off-r1",
+      "label": "Qwen4 off",
+      "scores": {
+        "base164": {
+          "passed": 151,
+          "total": 164,
+          "pass_at_1": 0.9207317073170732
+        },
+        "plus164": {
+          "passed": 144,
+          "total": 164,
+          "pass_at_1": 0.8780487804878049
+        },
+        "plus163": {
+          "passed": 144,
+          "total": 163,
+          "pass_at_1": 0.8834355828220859
+        }
+      },
+      "tasks": [
+        {
+          "task_id": "HumanEval/0",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/1",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/2",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/3",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/4",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/5",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/6",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/7",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/8",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/9",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/10",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/11",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/12",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/13",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/14",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/15",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/16",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/17",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/18",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/19",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/20",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/21",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/22",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/23",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/24",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/25",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/26",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/27",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/28",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/29",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/30",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/31",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/32",
+          "base_passed": true,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/33",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/34",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/35",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/36",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/37",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/38",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/39",
+          "base_passed": true,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/40",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/41",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/42",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/43",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/44",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/45",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/46",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/47",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/48",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/49",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/50",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/51",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/52",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/53",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/54",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/55",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/56",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/57",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/58",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/59",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/60",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/61",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/62",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/63",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/64",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/65",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/66",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/67",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/68",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/69",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/70",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/71",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/72",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/73",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/74",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/75",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/76",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/77",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/78",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/79",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/80",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/81",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/82",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/83",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/84",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/85",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/86",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/87",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/88",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/89",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/90",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/91",
+          "base_passed": true,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/92",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/93",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/94",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/95",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/96",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/97",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/98",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/99",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/100",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/101",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/102",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/103",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/104",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/105",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/106",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/107",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/108",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/109",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/110",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/111",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/112",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/113",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/114",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/115",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/116",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/117",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/118",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/119",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/120",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/121",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/122",
+          "base_passed": true,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/123",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/124",
+          "base_passed": true,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/125",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/126",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/127",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/128",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/129",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/130",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/131",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/132",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/133",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/134",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/135",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/136",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/137",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/138",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/139",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/140",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/141",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/142",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/143",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/144",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/145",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/146",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/147",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/148",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/149",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/150",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/151",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/152",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/153",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/154",
+          "base_passed": true,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/155",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/156",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/157",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/158",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/159",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/160",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/161",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/162",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/163",
+          "base_passed": true,
+          "plus_passed": false
+        }
+      ],
+      "server": {
+        "image_id": "sha256:562da78087e2b2cdd20e57c8129f716f312e404481d5f961564d5b9bbe3f93ec",
+        "image_reference": "lmsysorg/sglang@sha256:ee7b5f2e97a68a122f172f26bbb6bc76f7f3e505999f302059364fd4d44eefaf",
+        "model_revision": "7d83fac3c8f038eebf69d6373e332853fb5001a7",
+        "started_at": "2026-12-07T06:12:50.907662408Z",
+        "server_startup_id": "7ec277716ca5250cee37f394dc47251240e3912aea222bd718f80d6223d6c253:2026-12-07T06:12:50.907662408Z",
+        "sidecar_sha256": "7997ad5aea707407fdb153c65f2fd9e05b57e2dc087adfd10ac4567d37612f19",
+        "argv_sha256": "3d5af4c64e029c7e95e6c9a1f5e7a0cdbc554fd5d86861ded0d49554ec0e9d73"
+      },
+      "generation": {
+        "elapsed_s": 1538.1749366346048,
+        "prompt_tokens": 30667,
+        "completion_tokens": 59586,
+        "flags": {
+          "empty": 0,
+          "truncated": 1,
+          "reasoning_leak": 0
+        }
+      },
+      "provenance": {
+        "generation": {
+          "summary_sha256": "9ec05a4bde18b87a1110ddfca36b989d8a20b77df010d619ebb4ed9e291ab25d",
+          "identity_sha256": "418cd22d5cd3f68b408b0ace23aa937f4ba0b238026c1c802c4f10dca1244610",
+          "samples_sha256": "0736953ceb8667cac75f13f3d49718e46220e6c1fda60d93e9d6bf68d4c1359a",
+          "request_set_sha256": "ab953a7a28dc6ce27e766190407e681aa0ddbd89b7e936f38bf46dcb4372766f",
+          "prompt_set_sha256": "3248f1f5250c10b66579578d6b8cf8d3125f43be29a5bbaf0905e4e8d115f607"
+        },
+        "evaluation": {
+          "summary_sha256": "40f701623be0117ff7a97db61dcc3fcb58e4d6cd7ffd5824424d3976a92acf1d",
+          "identity_sha256": "fba881928e7f7f6c2cf7729278dc10c4a1a5e043661e3e393076c102fb9e6c61",
+          "worker_sha256": "89dca75f063ce7dcb02fd6b62fe531599018bb45975a3919dd2efa34a0f19067"
+        }
+      }
+    },
+    {
+      "run": "qwen4-mtp-r1",
+      "label": "Qwen4 MTP",
+      "scores": {
+        "base164": {
+          "passed": 151,
+          "total": 164,
+          "pass_at_1": 0.9207317073170732
+        },
+        "plus164": {
+          "passed": 141,
+          "total": 164,
+          "pass_at_1": 0.8597560975609756
+        },
+        "plus163": {
+          "passed": 141,
+          "total": 163,
+          "pass_at_1": 0.8650306748466258
+        }
+      },
+      "tasks": [
+        {
+          "task_id": "HumanEval/0",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/1",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/2",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/3",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/4",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/5",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/6",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/7",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/8",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/9",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/10",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/11",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/12",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/13",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/14",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/15",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/16",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/17",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/18",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/19",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/20",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/21",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/22",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/23",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/24",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/25",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/26",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/27",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/28",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/29",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/30",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/31",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/32",
+          "base_passed": true,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/33",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/34",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/35",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/36",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/37",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/38",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/39",
+          "base_passed": true,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/40",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/41",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/42",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/43",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/44",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/45",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/46",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/47",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/48",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/49",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/50",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/51",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/52",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/53",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/54",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/55",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/56",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/57",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/58",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/59",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/60",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/61",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/62",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/63",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/64",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/65",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/66",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/67",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/68",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/69",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/70",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/71",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/72",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/73",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/74",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/75",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/76",
+          "base_passed": true,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/77",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/78",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/79",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/80",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/81",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/82",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/83",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/84",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/85",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/86",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/87",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/88",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/89",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/90",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/91",
+          "base_passed": true,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/92",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/93",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/94",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/95",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/96",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/97",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/98",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/99",
+          "base_passed": true,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/100",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/101",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/102",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/103",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/104",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/105",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/106",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/107",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/108",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/109",
+          "base_passed": true,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/110",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/111",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/112",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/113",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/114",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/115",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/116",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/117",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/118",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/119",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/120",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/121",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/122",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/123",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/124",
+          "base_passed": true,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/125",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/126",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/127",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/128",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/129",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/130",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/131",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/132",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/133",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/134",
+          "base_passed": true,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/135",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/136",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/137",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/138",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/139",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/140",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/141",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/142",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/143",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/144",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/145",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/146",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/147",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/148",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/149",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/150",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/151",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/152",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/153",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/154",
+          "base_passed": true,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/155",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/156",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/157",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/158",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/159",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/160",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/161",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/162",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/163",
+          "base_passed": true,
+          "plus_passed": false
+        }
+      ],
+      "server": {
+        "image_id": "sha256:562da78087e2b2cdd20e57c8129f716f312e404481d5f961564d5b9bbe3f93ec",
+        "image_reference": "lmsysorg/sglang@sha256:ee7b5f2e97a68a122f172f26bbb6bc76f7f3e505999f302059364fd4d44eefaf",
+        "model_revision": "7d83fac3c8f038eebf69d6373e332853fb5001a7",
+        "started_at": "2026-12-07T06:41:39.120038516Z",
+        "server_startup_id": "6c45f2f73a8c725e2c0e0114e4b9dd552cd327d4b2765515ad0ef4cd258aa7cb:2026-12-07T06:41:39.120038516Z",
+        "sidecar_sha256": "c9020faedd2bbb73bf90a08fab8e4624aad2f53532fc558391854bcb2e950cd3",
+        "argv_sha256": "a7b0fcc6ee65b154bf5fa4711734c444d00807e1186cf2aff7914b5ad38b19fb"
+      },
+      "generation": {
+        "elapsed_s": 956.5881512934575,
+        "prompt_tokens": 30667,
+        "completion_tokens": 58505,
+        "flags": {
+          "empty": 0,
+          "truncated": 1,
+          "reasoning_leak": 0
+        }
+      },
+      "provenance": {
+        "generation": {
+          "summary_sha256": "c506bcb564349f2dfeaa832e560ad583c60afdc204efc93dc2576581d6165387",
+          "identity_sha256": "6a4415ba9d7920018a57d5dd1f36176c819cc4e392e35e6ad6f375009627df17",
+          "samples_sha256": "db19085455e86f371ac2de43a68b8a04c22508c01cb5d92c3e4fefbd74d118a4",
+          "request_set_sha256": "ab953a7a28dc6ce27e766190407e681aa0ddbd89b7e936f38bf46dcb4372766f",
+          "prompt_set_sha256": "3248f1f5250c10b66579578d6b8cf8d3125f43be29a5bbaf0905e4e8d115f607"
+        },
+        "evaluation": {
+          "summary_sha256": "8332be2333f34a46c3d8866095401b5b05a1b476d8bf91a21f0fac0d905feda7",
+          "identity_sha256": "5db96ab7dda7b90367d80dadfea1c78a0bb9793da1b85606dacb37941e749766",
+          "worker_sha256": "909bd3e7dd8752ac750aa182d8a07645508190df1ea77b6670fd95166e65614b"
+        }
+      }
+    },
+    {
+      "run": "qwen4-dflash2-r1",
+      "label": "Qwen4 DFlash2",
+      "scores": {
+        "base164": {
+          "passed": 154,
+          "total": 164,
+          "pass_at_1": 0.9390243902439024
+        },
+        "plus164": {
+          "passed": 146,
+          "total": 164,
+          "pass_at_1": 0.8902439024390244
+        },
+        "plus163": {
+          "passed": 146,
+          "total": 163,
+          "pass_at_1": 0.8957055214723927
+        }
+      },
+      "tasks": [
+        {
+          "task_id": "HumanEval/0",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/1",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/2",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/3",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/4",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/5",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/6",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/7",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/8",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/9",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/10",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/11",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/12",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/13",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/14",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/15",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/16",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/17",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/18",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/19",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/20",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/21",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/22",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/23",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/24",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/25",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/26",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/27",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/28",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/29",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/30",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/31",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/32",
+          "base_passed": true,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/33",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/34",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/35",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/36",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/37",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/38",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/39",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/40",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/41",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/42",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/43",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/44",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/45",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/46",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/47",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/48",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/49",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/50",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/51",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/52",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/53",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/54",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/55",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/56",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/57",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/58",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/59",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/60",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/61",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/62",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/63",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/64",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/65",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/66",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/67",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/68",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/69",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/70",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/71",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/72",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/73",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/74",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/75",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/76",
+          "base_passed": true,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/77",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/78",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/79",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/80",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/81",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/82",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/83",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/84",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/85",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/86",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/87",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/88",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/89",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/90",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/91",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/92",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/93",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/94",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/95",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/96",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/97",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/98",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/99",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/100",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/101",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/102",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/103",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/104",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/105",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/106",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/107",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/108",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/109",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/110",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/111",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/112",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/113",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/114",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/115",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/116",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/117",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/118",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/119",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/120",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/121",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/122",
+          "base_passed": true,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/123",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/124",
+          "base_passed": true,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/125",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/126",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/127",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/128",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/129",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/130",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/131",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/132",
+          "base_passed": true,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/133",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/134",
+          "base_passed": true,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/135",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/136",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/137",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/138",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/139",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/140",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/141",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/142",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/143",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/144",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/145",
+          "base_passed": false,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/146",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/147",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/148",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/149",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/150",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/151",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/152",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/153",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/154",
+          "base_passed": true,
+          "plus_passed": false
+        },
+        {
+          "task_id": "HumanEval/155",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/156",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/157",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/158",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/159",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/160",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/161",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/162",
+          "base_passed": true,
+          "plus_passed": true
+        },
+        {
+          "task_id": "HumanEval/163",
+          "base_passed": true,
+          "plus_passed": false
+        }
+      ],
+      "server": {
+        "image_id": "sha256:562da78087e2b2cdd20e57c8129f716f312e404481d5f961564d5b9bbe3f93ec",
+        "image_reference": "lmsysorg/sglang@sha256:ee7b5f2e97a68a122f172f26bbb6bc76f7f3e505999f302059364fd4d44eefaf",
+        "model_revision": "7d83fac3c8f038eebf69d6373e332853fb5001a7",
+        "started_at": "2026-12-07T07:00:39.403702964Z",
+        "server_startup_id": "e0f2924246ae46143f47759334243ffab449a9d91724cd536a42a3211d3c2b24:2026-12-07T07:00:39.403702964Z",
+        "sidecar_sha256": "d79d95e348f6209f8f032e350e34b95ff0f8355a1ca84ec576ba62ff95bf1cb8",
+        "argv_sha256": "a981c1923a3250c56d03912954060ba8b5cfa38663e8549e29bd14a94a6d7613"
+      },
+      "generation": {
+        "elapsed_s": 473.53616099385545,
+        "prompt_tokens": 30667,
+        "completion_tokens": 56231,
+        "flags": {
+          "empty": 0,
+          "truncated": 0,
+          "reasoning_leak": 0
+        }
+      },
+      "provenance": {
+        "generation": {
+          "summary_sha256": "aaa738ef7eff3a6c53ba86f4f09b7b59fafa62e2f86af52196e8ffcdc54b2300",
+          "identity_sha256": "0e5ecaa6b1818192d17f1742e2d84087dea1c34486f7fb2906495b658a0f3514",
+          "samples_sha256": "f6e697fe0b9e48246e385487d3c2ca2357a1a368a577e79919d35f38cf627018",
+          "request_set_sha256": "ab953a7a28dc6ce27e766190407e681aa0ddbd89b7e936f38bf46dcb4372766f",
+          "prompt_set_sha256": "3248f1f5250c10b66579578d6b8cf8d3125f43be29a5bbaf0905e4e8d115f607"
+        },
+        "evaluation": {
+          "summary_sha256": "1e138ee8366ba77e8e6c4cc0690542503642e7d712418a1e3774501358c3b4ce",
+          "identity_sha256": "4e73e7f7d20ff6f6239f46590de1aa144e7465759ce182c84700b5ea2fd96cd7",
+          "worker_sha256": "e6072349153741b54e8f2dcee588aea62b7da3b7762c27c40058e90f86176754"
+        }
+      }
+    }
+  ],
+  "paired": [
+    {
+      "reference": "qwen4-off-r1",
+      "candidate": "qwen4-mtp-r1",
+      "metrics": {
+        "base164": {
+          "gain": 2,
+          "loss": 2,
+          "both_correct": 149,
+          "both_wrong": 11,
+          "gain_ids": [
+            "HumanEval/76",
+            "HumanEval/103"
+          ],
+          "loss_ids": [
+            "HumanEval/83",
+            "HumanEval/101"
+          ],
+          "both_correct_ids": [
+            "HumanEval/0",
+            "HumanEval/1",
+            "HumanEval/2",
+            "HumanEval/3",
+            "HumanEval/4",
+            "HumanEval/5",
+            "HumanEval/6",
+            "HumanEval/7",
+            "HumanEval/8",
+            "HumanEval/9",
+            "HumanEval/10",
+            "HumanEval/11",
+            "HumanEval/12",
+            "HumanEval/13",
+            "HumanEval/14",
+            "HumanEval/15",
+            "HumanEval/16",
+            "HumanEval/17",
+            "HumanEval/18",
+            "HumanEval/19",
+            "HumanEval/20",
+            "HumanEval/21",
+            "HumanEval/22",
+            "HumanEval/23",
+            "HumanEval/24",
+            "HumanEval/25",
+            "HumanEval/26",
+            "HumanEval/27",
+            "HumanEval/28",
+            "HumanEval/29",
+            "HumanEval/30",
+            "HumanEval/31",
+            "HumanEval/32",
+            "HumanEval/33",
+            "HumanEval/34",
+            "HumanEval/35",
+            "HumanEval/36",
+            "HumanEval/37",
+            "HumanEval/38",
+            "HumanEval/39",
+            "HumanEval/40",
+            "HumanEval/41",
+            "HumanEval/42",
+            "HumanEval/43",
+            "HumanEval/44",
+            "HumanEval/45",
+            "HumanEval/46",
+            "HumanEval/47",
+            "HumanEval/48",
+            "HumanEval/49",
+            "HumanEval/50",
+            "HumanEval/51",
+            "HumanEval/52",
+            "HumanEval/53",
+            "HumanEval/54",
+            "HumanEval/55",
+            "HumanEval/56",
+            "HumanEval/57",
+            "HumanEval/58",
+            "HumanEval/59",
+            "HumanEval/60",
+            "HumanEval/61",
+            "HumanEval/62",
+            "HumanEval/63",
+            "HumanEval/64",
+            "HumanEval/65",
+            "HumanEval/66",
+            "HumanEval/67",
+            "HumanEval/68",
+            "HumanEval/70",
+            "HumanEval/71",
+            "HumanEval/72",
+            "HumanEval/73",
+            "HumanEval/74",
+            "HumanEval/77",
+            "HumanEval/78",
+            "HumanEval/79",
+            "HumanEval/80",
+            "HumanEval/81",
+            "HumanEval/82",
+            "HumanEval/84",
+            "HumanEval/85",
+            "HumanEval/86",
+            "HumanEval/87",
+            "HumanEval/88",
+            "HumanEval/89",
+            "HumanEval/90",
+            "HumanEval/91",
+            "HumanEval/92",
+            "HumanEval/94",
+            "HumanEval/95",
+            "HumanEval/96",
+            "HumanEval/98",
+            "HumanEval/99",
+            "HumanEval/100",
+            "HumanEval/102",
+            "HumanEval/104",
+            "HumanEval/105",
+            "HumanEval/106",
+            "HumanEval/107",
+            "HumanEval/108",
+            "HumanEval/109",
+            "HumanEval/110",
+            "HumanEval/111",
+            "HumanEval/112",
+            "HumanEval/114",
+            "HumanEval/115",
+            "HumanEval/116",
+            "HumanEval/117",
+            "HumanEval/118",
+            "HumanEval/119",
+            "HumanEval/121",
+            "HumanEval/122",
+            "HumanEval/123",
+            "HumanEval/124",
+            "HumanEval/125",
+            "HumanEval/126",
+            "HumanEval/128",
+            "HumanEval/129",
+            "HumanEval/131",
+            "HumanEval/133",
+            "HumanEval/134",
+            "HumanEval/135",
+            "HumanEval/136",
+            "HumanEval/137",
+            "HumanEval/138",
+            "HumanEval/139",
+            "HumanEval/141",
+            "HumanEval/142",
+            "HumanEval/143",
+            "HumanEval/144",
+            "HumanEval/146",
+            "HumanEval/147",
+            "HumanEval/148",
+            "HumanEval/149",
+            "HumanEval/150",
+            "HumanEval/151",
+            "HumanEval/152",
+            "HumanEval/153",
+            "HumanEval/154",
+            "HumanEval/155",
+            "HumanEval/156",
+            "HumanEval/157",
+            "HumanEval/158",
+            "HumanEval/159",
+            "HumanEval/160",
+            "HumanEval/161",
+            "HumanEval/162",
+            "HumanEval/163"
+          ],
+          "both_wrong_ids": [
+            "HumanEval/69",
+            "HumanEval/75",
+            "HumanEval/93",
+            "HumanEval/97",
+            "HumanEval/113",
+            "HumanEval/120",
+            "HumanEval/127",
+            "HumanEval/130",
+            "HumanEval/132",
+            "HumanEval/140",
+            "HumanEval/145"
+          ]
+        },
+        "plus164": {
+          "gain": 2,
+          "loss": 5,
+          "both_correct": 139,
+          "both_wrong": 18,
+          "gain_ids": [
+            "HumanEval/103",
+            "HumanEval/122"
+          ],
+          "loss_ids": [
+            "HumanEval/83",
+            "HumanEval/99",
+            "HumanEval/101",
+            "HumanEval/109",
+            "HumanEval/134"
+          ],
+          "both_correct_ids": [
+            "HumanEval/0",
+            "HumanEval/1",
+            "HumanEval/2",
+            "HumanEval/3",
+            "HumanEval/4",
+            "HumanEval/5",
+            "HumanEval/6",
+            "HumanEval/7",
+            "HumanEval/8",
+            "HumanEval/9",
+            "HumanEval/10",
+            "HumanEval/11",
+            "HumanEval/12",
+            "HumanEval/13",
+            "HumanEval/14",
+            "HumanEval/15",
+            "HumanEval/16",
+            "HumanEval/17",
+            "HumanEval/18",
+            "HumanEval/19",
+            "HumanEval/20",
+            "HumanEval/21",
+            "HumanEval/22",
+            "HumanEval/23",
+            "HumanEval/24",
+            "HumanEval/25",
+            "HumanEval/26",
+            "HumanEval/27",
+            "HumanEval/28",
+            "HumanEval/29",
+            "HumanEval/30",
+            "HumanEval/31",
+            "HumanEval/33",
+            "HumanEval/34",
+            "HumanEval/35",
+            "HumanEval/36",
+            "HumanEval/37",
+            "HumanEval/38",
+            "HumanEval/40",
+            "HumanEval/41",
+            "HumanEval/42",
+            "HumanEval/43",
+            "HumanEval/44",
+            "HumanEval/45",
+            "HumanEval/46",
+            "HumanEval/47",
+            "HumanEval/48",
+            "HumanEval/49",
+            "HumanEval/50",
+            "HumanEval/51",
+            "HumanEval/52",
+            "HumanEval/53",
+            "HumanEval/54",
+            "HumanEval/55",
+            "HumanEval/56",
+            "HumanEval/57",
+            "HumanEval/58",
+            "HumanEval/59",
+            "HumanEval/60",
+            "HumanEval/61",
+            "HumanEval/62",
+            "HumanEval/63",
+            "HumanEval/64",
+            "HumanEval/65",
+            "HumanEval/66",
+            "HumanEval/67",
+            "HumanEval/68",
+            "HumanEval/70",
+            "HumanEval/71",
+            "HumanEval/72",
+            "HumanEval/73",
+            "HumanEval/74",
+            "HumanEval/77",
+            "HumanEval/78",
+            "HumanEval/79",
+            "HumanEval/80",
+            "HumanEval/81",
+            "HumanEval/82",
+            "HumanEval/84",
+            "HumanEval/85",
+            "HumanEval/86",
+            "HumanEval/87",
+            "HumanEval/88",
+            "HumanEval/89",
+            "HumanEval/90",
+            "HumanEval/92",
+            "HumanEval/94",
+            "HumanEval/95",
+            "HumanEval/96",
+            "HumanEval/98",
+            "HumanEval/100",
+            "HumanEval/102",
+            "HumanEval/104",
+            "HumanEval/105",
+            "HumanEval/106",
+            "HumanEval/107",
+            "HumanEval/108",
+            "HumanEval/110",
+            "HumanEval/111",
+            "HumanEval/112",
+            "HumanEval/114",
+            "HumanEval/115",
+            "HumanEval/116",
+            "HumanEval/117",
+            "HumanEval/118",
+            "HumanEval/119",
+            "HumanEval/121",
+            "HumanEval/123",
+            "HumanEval/125",
+            "HumanEval/126",
+            "HumanEval/128",
+            "HumanEval/129",
+            "HumanEval/131",
+            "HumanEval/133",
+            "HumanEval/135",
+            "HumanEval/136",
+            "HumanEval/137",
+            "HumanEval/138",
+            "HumanEval/139",
+            "HumanEval/141",
+            "HumanEval/142",
+            "HumanEval/143",
+            "HumanEval/144",
+            "HumanEval/146",
+            "HumanEval/147",
+            "HumanEval/148",
+            "HumanEval/149",
+            "HumanEval/150",
+            "HumanEval/151",
+            "HumanEval/152",
+            "HumanEval/153",
+            "HumanEval/155",
+            "HumanEval/156",
+            "HumanEval/157",
+            "HumanEval/158",
+            "HumanEval/159",
+            "HumanEval/160",
+            "HumanEval/161",
+            "HumanEval/162"
+          ],
+          "both_wrong_ids": [
+            "HumanEval/32",
+            "HumanEval/39",
+            "HumanEval/69",
+            "HumanEval/75",
+            "HumanEval/76",
+            "HumanEval/91",
+            "HumanEval/93",
+            "HumanEval/97",
+            "HumanEval/113",
+            "HumanEval/120",
+            "HumanEval/124",
+            "HumanEval/127",
+            "HumanEval/130",
+            "HumanEval/132",
+            "HumanEval/140",
+            "HumanEval/145",
+            "HumanEval/154",
+            "HumanEval/163"
+          ]
+        },
+        "plus163": {
+          "gain": 2,
+          "loss": 5,
+          "both_correct": 139,
+          "both_wrong": 17,
+          "gain_ids": [
+            "HumanEval/103",
+            "HumanEval/122"
+          ],
+          "loss_ids": [
+            "HumanEval/83",
+            "HumanEval/99",
+            "HumanEval/101",
+            "HumanEval/109",
+            "HumanEval/134"
+          ],
+          "both_correct_ids": [
+            "HumanEval/0",
+            "HumanEval/1",
+            "HumanEval/2",
+            "HumanEval/3",
+            "HumanEval/4",
+            "HumanEval/5",
+            "HumanEval/6",
+            "HumanEval/7",
+            "HumanEval/8",
+            "HumanEval/9",
+            "HumanEval/10",
+            "HumanEval/11",
+            "HumanEval/12",
+            "HumanEval/13",
+            "HumanEval/14",
+            "HumanEval/15",
+            "HumanEval/16",
+            "HumanEval/17",
+            "HumanEval/18",
+            "HumanEval/19",
+            "HumanEval/20",
+            "HumanEval/21",
+            "HumanEval/22",
+            "HumanEval/23",
+            "HumanEval/24",
+            "HumanEval/25",
+            "HumanEval/26",
+            "HumanEval/27",
+            "HumanEval/28",
+            "HumanEval/29",
+            "HumanEval/30",
+            "HumanEval/31",
+            "HumanEval/33",
+            "HumanEval/34",
+            "HumanEval/35",
+            "HumanEval/36",
+            "HumanEval/37",
+            "HumanEval/38",
+            "HumanEval/40",
+            "HumanEval/41",
+            "HumanEval/42",
+            "HumanEval/43",
+            "HumanEval/44",
+            "HumanEval/45",
+            "HumanEval/46",
+            "HumanEval/47",
+            "HumanEval/48",
+            "HumanEval/49",
+            "HumanEval/50",
+            "HumanEval/51",
+            "HumanEval/52",
+            "HumanEval/53",
+            "HumanEval/54",
+            "HumanEval/55",
+            "HumanEval/56",
+            "HumanEval/57",
+            "HumanEval/58",
+            "HumanEval/59",
+            "HumanEval/60",
+            "HumanEval/61",
+            "HumanEval/62",
+            "HumanEval/63",
+            "HumanEval/64",
+            "HumanEval/65",
+            "HumanEval/66",
+            "HumanEval/67",
+            "HumanEval/68",
+            "HumanEval/70",
+            "HumanEval/71",
+            "HumanEval/72",
+            "HumanEval/73",
+            "HumanEval/74",
+            "HumanEval/77",
+            "HumanEval/78",
+            "HumanEval/79",
+            "HumanEval/80",
+            "HumanEval/81",
+            "HumanEval/82",
+            "HumanEval/84",
+            "HumanEval/85",
+            "HumanEval/86",
+            "HumanEval/87",
+            "HumanEval/88",
+            "HumanEval/89",
+            "HumanEval/90",
+            "HumanEval/92",
+            "HumanEval/94",
+            "HumanEval/95",
+            "HumanEval/96",
+            "HumanEval/98",
+            "HumanEval/100",
+            "HumanEval/102",
+            "HumanEval/104",
+            "HumanEval/105",
+            "HumanEval/106",
+            "HumanEval/107",
+            "HumanEval/108",
+            "HumanEval/110",
+            "HumanEval/111",
+            "HumanEval/112",
+            "HumanEval/114",
+            "HumanEval/115",
+            "HumanEval/116",
+            "HumanEval/117",
+            "HumanEval/118",
+            "HumanEval/119",
+            "HumanEval/121",
+            "HumanEval/123",
+            "HumanEval/125",
+            "HumanEval/126",
+            "HumanEval/128",
+            "HumanEval/129",
+            "HumanEval/131",
+            "HumanEval/133",
+            "HumanEval/135",
+            "HumanEval/136",
+            "HumanEval/137",
+            "HumanEval/138",
+            "HumanEval/139",
+            "HumanEval/141",
+            "HumanEval/142",
+            "HumanEval/143",
+            "HumanEval/144",
+            "HumanEval/146",
+            "HumanEval/147",
+            "HumanEval/148",
+            "HumanEval/149",
+            "HumanEval/150",
+            "HumanEval/151",
+            "HumanEval/152",
+            "HumanEval/153",
+            "HumanEval/155",
+            "HumanEval/156",
+            "HumanEval/157",
+            "HumanEval/158",
+            "HumanEval/159",
+            "HumanEval/160",
+            "HumanEval/161",
+            "HumanEval/162"
+          ],
+          "both_wrong_ids": [
+            "HumanEval/39",
+            "HumanEval/69",
+            "HumanEval/75",
+            "HumanEval/76",
+            "HumanEval/91",
+            "HumanEval/93",
+            "HumanEval/97",
+            "HumanEval/113",
+            "HumanEval/120",
+            "HumanEval/124",
+            "HumanEval/127",
+            "HumanEval/130",
+            "HumanEval/132",
+            "HumanEval/140",
+            "HumanEval/145",
+            "HumanEval/154",
+            "HumanEval/163"
+          ]
+        }
+      }
+    },
+    {
+      "reference": "qwen4-off-r1",
+      "candidate": "qwen4-dflash2-r1",
+      "metrics": {
+        "base164": {
+          "gain": 6,
+          "loss": 3,
+          "both_correct": 148,
+          "both_wrong": 7,
+          "gain_ids": [
+            "HumanEval/69",
+            "HumanEval/75",
+            "HumanEval/76",
+            "HumanEval/93",
+            "HumanEval/103",
+            "HumanEval/132"
+          ],
+          "loss_ids": [
+            "HumanEval/39",
+            "HumanEval/91",
+            "HumanEval/101"
+          ],
+          "both_correct_ids": [
+            "HumanEval/0",
+            "HumanEval/1",
+            "HumanEval/2",
+            "HumanEval/3",
+            "HumanEval/4",
+            "HumanEval/5",
+            "HumanEval/6",
+            "HumanEval/7",
+            "HumanEval/8",
+            "HumanEval/9",
+            "HumanEval/10",
+            "HumanEval/11",
+            "HumanEval/12",
+            "HumanEval/13",
+            "HumanEval/14",
+            "HumanEval/15",
+            "HumanEval/16",
+            "HumanEval/17",
+            "HumanEval/18",
+            "HumanEval/19",
+            "HumanEval/20",
+            "HumanEval/21",
+            "HumanEval/22",
+            "HumanEval/23",
+            "HumanEval/24",
+            "HumanEval/25",
+            "HumanEval/26",
+            "HumanEval/27",
+            "HumanEval/28",
+            "HumanEval/29",
+            "HumanEval/30",
+            "HumanEval/31",
+            "HumanEval/32",
+            "HumanEval/33",
+            "HumanEval/34",
+            "HumanEval/35",
+            "HumanEval/36",
+            "HumanEval/37",
+            "HumanEval/38",
+            "HumanEval/40",
+            "HumanEval/41",
+            "HumanEval/42",
+            "HumanEval/43",
+            "HumanEval/44",
+            "HumanEval/45",
+            "HumanEval/46",
+            "HumanEval/47",
+            "HumanEval/48",
+            "HumanEval/49",
+            "HumanEval/50",
+            "HumanEval/51",
+            "HumanEval/52",
+            "HumanEval/53",
+            "HumanEval/54",
+            "HumanEval/55",
+            "HumanEval/56",
+            "HumanEval/57",
+            "HumanEval/58",
+            "HumanEval/59",
+            "HumanEval/60",
+            "HumanEval/61",
+            "HumanEval/62",
+            "HumanEval/63",
+            "HumanEval/64",
+            "HumanEval/65",
+            "HumanEval/66",
+            "HumanEval/67",
+            "HumanEval/68",
+            "HumanEval/70",
+            "HumanEval/71",
+            "HumanEval/72",
+            "HumanEval/73",
+            "HumanEval/74",
+            "HumanEval/77",
+            "HumanEval/78",
+            "HumanEval/79",
+            "HumanEval/80",
+            "HumanEval/81",
+            "HumanEval/82",
+            "HumanEval/83",
+            "HumanEval/84",
+            "HumanEval/85",
+            "HumanEval/86",
+            "HumanEval/87",
+            "HumanEval/88",
+            "HumanEval/89",
+            "HumanEval/90",
+            "HumanEval/92",
+            "HumanEval/94",
+            "HumanEval/95",
+            "HumanEval/96",
+            "HumanEval/98",
+            "HumanEval/99",
+            "HumanEval/100",
+            "HumanEval/102",
+            "HumanEval/104",
+            "HumanEval/105",
+            "HumanEval/106",
+            "HumanEval/107",
+            "HumanEval/108",
+            "HumanEval/109",
+            "HumanEval/110",
+            "HumanEval/111",
+            "HumanEval/112",
+            "HumanEval/114",
+            "HumanEval/115",
+            "HumanEval/116",
+            "HumanEval/117",
+            "HumanEval/118",
+            "HumanEval/119",
+            "HumanEval/121",
+            "HumanEval/122",
+            "HumanEval/123",
+            "HumanEval/124",
+            "HumanEval/125",
+            "HumanEval/126",
+            "HumanEval/128",
+            "HumanEval/129",
+            "HumanEval/131",
+            "HumanEval/133",
+            "HumanEval/134",
+            "HumanEval/135",
+            "HumanEval/136",
+            "HumanEval/137",
+            "HumanEval/138",
+            "HumanEval/139",
+            "HumanEval/141",
+            "HumanEval/142",
+            "HumanEval/143",
+            "HumanEval/144",
+            "HumanEval/146",
+            "HumanEval/147",
+            "HumanEval/148",
+            "HumanEval/149",
+            "HumanEval/150",
+            "HumanEval/151",
+            "HumanEval/152",
+            "HumanEval/153",
+            "HumanEval/154",
+            "HumanEval/155",
+            "HumanEval/156",
+            "HumanEval/157",
+            "HumanEval/158",
+            "HumanEval/159",
+            "HumanEval/160",
+            "HumanEval/161",
+            "HumanEval/162",
+            "HumanEval/163"
+          ],
+          "both_wrong_ids": [
+            "HumanEval/97",
+            "HumanEval/113",
+            "HumanEval/120",
+            "HumanEval/127",
+            "HumanEval/130",
+            "HumanEval/140",
+            "HumanEval/145"
+          ]
+        },
+        "plus164": {
+          "gain": 4,
+          "loss": 2,
+          "both_correct": 142,
+          "both_wrong": 16,
+          "gain_ids": [
+            "HumanEval/69",
+            "HumanEval/75",
+            "HumanEval/93",
+            "HumanEval/103"
+          ],
+          "loss_ids": [
+            "HumanEval/101",
+            "HumanEval/134"
+          ],
+          "both_correct_ids": [
+            "HumanEval/0",
+            "HumanEval/1",
+            "HumanEval/2",
+            "HumanEval/3",
+            "HumanEval/4",
+            "HumanEval/5",
+            "HumanEval/6",
+            "HumanEval/7",
+            "HumanEval/8",
+            "HumanEval/9",
+            "HumanEval/10",
+            "HumanEval/11",
+            "HumanEval/12",
+            "HumanEval/13",
+            "HumanEval/14",
+            "HumanEval/15",
+            "HumanEval/16",
+            "HumanEval/17",
+            "HumanEval/18",
+            "HumanEval/19",
+            "HumanEval/20",
+            "HumanEval/21",
+            "HumanEval/22",
+            "HumanEval/23",
+            "HumanEval/24",
+            "HumanEval/25",
+            "HumanEval/26",
+            "HumanEval/27",
+            "HumanEval/28",
+            "HumanEval/29",
+            "HumanEval/30",
+            "HumanEval/31",
+            "HumanEval/33",
+            "HumanEval/34",
+            "HumanEval/35",
+            "HumanEval/36",
+            "HumanEval/37",
+            "HumanEval/38",
+            "HumanEval/40",
+            "HumanEval/41",
+            "HumanEval/42",
+            "HumanEval/43",
+            "HumanEval/44",
+            "HumanEval/45",
+            "HumanEval/46",
+            "HumanEval/47",
+            "HumanEval/48",
+            "HumanEval/49",
+            "HumanEval/50",
+            "HumanEval/51",
+            "HumanEval/52",
+            "HumanEval/53",
+            "HumanEval/54",
+            "HumanEval/55",
+            "HumanEval/56",
+            "HumanEval/57",
+            "HumanEval/58",
+            "HumanEval/59",
+            "HumanEval/60",
+            "HumanEval/61",
+            "HumanEval/62",
+            "HumanEval/63",
+            "HumanEval/64",
+            "HumanEval/65",
+            "HumanEval/66",
+            "HumanEval/67",
+            "HumanEval/68",
+            "HumanEval/70",
+            "HumanEval/71",
+            "HumanEval/72",
+            "HumanEval/73",
+            "HumanEval/74",
+            "HumanEval/77",
+            "HumanEval/78",
+            "HumanEval/79",
+            "HumanEval/80",
+            "HumanEval/81",
+            "HumanEval/82",
+            "HumanEval/83",
+            "HumanEval/84",
+            "HumanEval/85",
+            "HumanEval/86",
+            "HumanEval/87",
+            "HumanEval/88",
+            "HumanEval/89",
+            "HumanEval/90",
+            "HumanEval/92",
+            "HumanEval/94",
+            "HumanEval/95",
+            "HumanEval/96",
+            "HumanEval/98",
+            "HumanEval/99",
+            "HumanEval/100",
+            "HumanEval/102",
+            "HumanEval/104",
+            "HumanEval/105",
+            "HumanEval/106",
+            "HumanEval/107",
+            "HumanEval/108",
+            "HumanEval/109",
+            "HumanEval/110",
+            "HumanEval/111",
+            "HumanEval/112",
+            "HumanEval/114",
+            "HumanEval/115",
+            "HumanEval/116",
+            "HumanEval/117",
+            "HumanEval/118",
+            "HumanEval/119",
+            "HumanEval/121",
+            "HumanEval/123",
+            "HumanEval/125",
+            "HumanEval/126",
+            "HumanEval/128",
+            "HumanEval/129",
+            "HumanEval/131",
+            "HumanEval/133",
+            "HumanEval/135",
+            "HumanEval/136",
+            "HumanEval/137",
+            "HumanEval/138",
+            "HumanEval/139",
+            "HumanEval/141",
+            "HumanEval/142",
+            "HumanEval/143",
+            "HumanEval/144",
+            "HumanEval/146",
+            "HumanEval/147",
+            "HumanEval/148",
+            "HumanEval/149",
+            "HumanEval/150",
+            "HumanEval/151",
+            "HumanEval/152",
+            "HumanEval/153",
+            "HumanEval/155",
+            "HumanEval/156",
+            "HumanEval/157",
+            "HumanEval/158",
+            "HumanEval/159",
+            "HumanEval/160",
+            "HumanEval/161",
+            "HumanEval/162"
+          ],
+          "both_wrong_ids": [
+            "HumanEval/32",
+            "HumanEval/39",
+            "HumanEval/76",
+            "HumanEval/91",
+            "HumanEval/97",
+            "HumanEval/113",
+            "HumanEval/120",
+            "HumanEval/122",
+            "HumanEval/124",
+            "HumanEval/127",
+            "HumanEval/130",
+            "HumanEval/132",
+            "HumanEval/140",
+            "HumanEval/145",
+            "HumanEval/154",
+            "HumanEval/163"
+          ]
+        },
+        "plus163": {
+          "gain": 4,
+          "loss": 2,
+          "both_correct": 142,
+          "both_wrong": 15,
+          "gain_ids": [
+            "HumanEval/69",
+            "HumanEval/75",
+            "HumanEval/93",
+            "HumanEval/103"
+          ],
+          "loss_ids": [
+            "HumanEval/101",
+            "HumanEval/134"
+          ],
+          "both_correct_ids": [
+            "HumanEval/0",
+            "HumanEval/1",
+            "HumanEval/2",
+            "HumanEval/3",
+            "HumanEval/4",
+            "HumanEval/5",
+            "HumanEval/6",
+            "HumanEval/7",
+            "HumanEval/8",
+            "HumanEval/9",
+            "HumanEval/10",
+            "HumanEval/11",
+            "HumanEval/12",
+            "HumanEval/13",
+            "HumanEval/14",
+            "HumanEval/15",
+            "HumanEval/16",
+            "HumanEval/17",
+            "HumanEval/18",
+            "HumanEval/19",
+            "HumanEval/20",
+            "HumanEval/21",
+            "HumanEval/22",
+            "HumanEval/23",
+            "HumanEval/24",
+            "HumanEval/25",
+            "HumanEval/26",
+            "HumanEval/27",
+            "HumanEval/28",
+            "HumanEval/29",
+            "HumanEval/30",
+            "HumanEval/31",
+            "HumanEval/33",
+            "HumanEval/34",
+            "HumanEval/35",
+            "HumanEval/36",
+            "HumanEval/37",
+            "HumanEval/38",
+            "HumanEval/40",
+            "HumanEval/41",
+            "HumanEval/42",
+            "HumanEval/43",
+            "HumanEval/44",
+            "HumanEval/45",
+            "HumanEval/46",
+            "HumanEval/47",
+            "HumanEval/48",
+            "HumanEval/49",
+            "HumanEval/50",
+            "HumanEval/51",
+            "HumanEval/52",
+            "HumanEval/53",
+            "HumanEval/54",
+            "HumanEval/55",
+            "HumanEval/56",
+            "HumanEval/57",
+            "HumanEval/58",
+            "HumanEval/59",
+            "HumanEval/60",
+            "HumanEval/61",
+            "HumanEval/62",
+            "HumanEval/63",
+            "HumanEval/64",
+            "HumanEval/65",
+            "HumanEval/66",
+            "HumanEval/67",
+            "HumanEval/68",
+            "HumanEval/70",
+            "HumanEval/71",
+            "HumanEval/72",
+            "HumanEval/73",
+            "HumanEval/74",
+            "HumanEval/77",
+            "HumanEval/78",
+            "HumanEval/79",
+            "HumanEval/80",
+            "HumanEval/81",
+            "HumanEval/82",
+            "HumanEval/83",
+            "HumanEval/84",
+            "HumanEval/85",
+            "HumanEval/86",
+            "HumanEval/87",
+            "HumanEval/88",
+            "HumanEval/89",
+            "HumanEval/90",
+            "HumanEval/92",
+            "HumanEval/94",
+            "HumanEval/95",
+            "HumanEval/96",
+            "HumanEval/98",
+            "HumanEval/99",
+            "HumanEval/100",
+            "HumanEval/102",
+            "HumanEval/104",
+            "HumanEval/105",
+            "HumanEval/106",
+            "HumanEval/107",
+            "HumanEval/108",
+            "HumanEval/109",
+            "HumanEval/110",
+            "HumanEval/111",
+            "HumanEval/112",
+            "HumanEval/114",
+            "HumanEval/115",
+            "HumanEval/116",
+            "HumanEval/117",
+            "HumanEval/118",
+            "HumanEval/119",
+            "HumanEval/121",
+            "HumanEval/123",
+            "HumanEval/125",
+            "HumanEval/126",
+            "HumanEval/128",
+            "HumanEval/129",
+            "HumanEval/131",
+            "HumanEval/133",
+            "HumanEval/135",
+            "HumanEval/136",
+            "HumanEval/137",
+            "HumanEval/138",
+            "HumanEval/139",
+            "HumanEval/141",
+            "HumanEval/142",
+            "HumanEval/143",
+            "HumanEval/144",
+            "HumanEval/146",
+            "HumanEval/147",
+            "HumanEval/148",
+            "HumanEval/149",
+            "HumanEval/150",
+            "HumanEval/151",
+            "HumanEval/152",
+            "HumanEval/153",
+            "HumanEval/155",
+            "HumanEval/156",
+            "HumanEval/157",
+            "HumanEval/158",
+            "HumanEval/159",
+            "HumanEval/160",
+            "HumanEval/161",
+            "HumanEval/162"
+          ],
+          "both_wrong_ids": [
+            "HumanEval/39",
+            "HumanEval/76",
+            "HumanEval/91",
+            "HumanEval/97",
+            "HumanEval/113",
+            "HumanEval/120",
+            "HumanEval/122",
+            "HumanEval/124",
+            "HumanEval/127",
+            "HumanEval/130",
+            "HumanEval/132",
+            "HumanEval/140",
+            "HumanEval/145",
+            "HumanEval/154",
+            "HumanEval/163"
+          ]
+        }
+      }
+    }
+  ],
+  "methodology": {
+    "primary": "Base and official Plus retain every one of the 164 tasks; Plus requires both base and Plus to pass.",
+    "sensitivity": {
+      "excluded_task_id": "HumanEval/32",
+      "total": 163,
+      "meaning": "Predeclared diagnostic only; not a replacement for either full 164-task score."
+    },
+    "calibration": "Published evaluator environment passed all 164 canonical base and Plus tasks plus negative controls.",
+    "timing": "Sum of generation HTTP request times; excludes server startup and evaluator execution. Baseline was already warm; new servers received sanity requests.",
+    "flags": "Empty, truncated and reasoning-leaking responses are retained and graded as produced.",
+    "scope": "One generation per problem. Function synthesis only; no general accuracy, repository-agent, quantization-loss or speculative-exactness claim.",
+    "paired": "Task-level observations; gain/loss does not establish causation or deterministic equivalence."
+  }
+}

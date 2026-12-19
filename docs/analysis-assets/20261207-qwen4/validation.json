@@ -1,0 +1,37 @@
+{
+  "unit_tests_passed": 73,
+  "coverage_percent": 94.07114624505928,
+  "local_readiness_tests_passed": 9,
+  "local_readiness_class_statement_coverage_percent": 100,
+  "measured_server_startups": 7,
+  "fixed_requests_including_warmup": 105,
+  "fixed_measured_requests": 63,
+  "coding_model_requests": 84,
+  "coding_task_executions_passed": 21,
+  "coding_public_tests_passed": 84,
+  "coding_hidden_tests_passed": 105,
+  "preparation_failures": [
+    {
+      "run": "qwen4-off-r1",
+      "stage": "cache directory creation",
+      "reason": "permission denied in existing parent cache; used a new dedicated cache directory",
+      "performance_sample": false
+    },
+    {
+      "run": "qwen4-off-r1b",
+      "stage": "server argument validation",
+      "reason": "stock architecture allowlist rejected language-model-only; used disable-multimodal and recorded resident vision weights",
+      "performance_sample": false
+    }
+  ],
+  "fresh_startup_output_hash_matches": {
+    "qwen38_mtp3": "3/9",
+    "qwen4_off": "0/9",
+    "qwen4_dflash2": "0/9"
+  },
+  "limits": [
+    "No deterministic-output guarantee was established.",
+    "TileLang QSA static race warnings remain unexplained.",
+    "Three local coding tasks are not a public coding benchmark score."
+  ]
+}
