@@ -20,6 +20,7 @@ testpaths = ["tests"]
 [tool.coverage.run]
 source = [
     "thorbench.qwen4_bench",
+    "thorbench.matched",
     "thorbench.qwen4_report",
     "thorbench.accuracy_generate",
     "thorbench.accuracy_report",

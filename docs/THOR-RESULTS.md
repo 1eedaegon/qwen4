@@ -1,5 +1,7 @@
 # Qwen4-35B-A3B on Thor, December 20, 2026
 
+For a direct comparison with Qwen3.8, see the [same-runtime fixed-length run](MATCHED.md). The rest of this page covers separate DFlash2 experiments.
+
 I ran Qwen4 NVFP4 with DFlash2 block 8 on one Jetson AGX Thor. The server had four request slots and a shared budget of 139,264 tokens. The [protocol](THOR-COMPARISON-PLAN.md) lists the settings and workload revisions. The [measurements](analysis-assets/20261220-thor.json) include individual timings for the restart and llama-benchy tests.
 
 ## Concurrent chat requests
@@ -20,7 +22,7 @@ A completed request returned text and stopped before its output cap. Some trunca
 
 [NemoClaw-Thor](https://github.com/pastoriomarco/NemoClaw-Thor/blob/a3b90206d48b566d868dc7d36a2d2cf95d038e5c/serving/docs/QWEN38-FLASH-NEXT-FP4-LOCAL-THOR.md) reports 64.5, 83.7 and 125.8 tok/s for Qwen3.8 R8b at C1, C2 and C4. The models, serving stacks and timing methods differ. The comparison shows which tests both systems ran.
 
-Both thinking-off runs exceeded the published R8b throughput at all three concurrency levels. The [repeat](analysis-assets/20261220-repeat.json) used a fourth fresh start, the same prompt file, two passes and the same caps. It produced 7,179, 7,094 and 13,870 output tokens respectively. C1 dropped from 109.81 to 83.68 tok/s while C4 changed by less than 1 tok/s. The earlier Tool Eval result of 86/100 remains below R8b's 91–92. Only the fixed probe, thinking-off chat and [decision workload](DECISION-RESULTS.md) ran on this start.
+The [repeat](analysis-assets/20261220-repeat.json) used a fourth fresh start, the same prompt file, two passes and the same caps. It produced 7,179, 7,094 and 13,870 output tokens respectively. C1 dropped from 109.81 to 83.68 tok/s while C4 changed by less than 1 tok/s. The two C1 runs alone differ by 24%. Comparing either run directly with R8b would conflate runtime, model and speculation effects.
 
 ## Exact input lengths
 

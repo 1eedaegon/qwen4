@@ -1,10 +1,23 @@
 # Qwen4-35B-A3B on Jetson AGX Thor
 
-**This repository became public on December 20, 2026 (KST).** It covers response time, coding accuracy and local decision models on one Jetson AGX Thor. The first measurements come from [the December 7 comparison](https://github.com/1eedaegon/qwen3.8-vs-glm5.3/tree/b0a7e9c1782e8311910848a28fa342b4667fb556). See [CONTEXT.md](CONTEXT.md) for the setup and open questions.
+**This repository became public on December 20, 2026 (KST).** It covers response time and coding accuracy on one Jetson AGX Thor. The first measurements come from [the December 7 comparison](https://github.com/1eedaegon/qwen3.8-vs-glm5.3/tree/b0a7e9c1782e8311910848a28fa342b4667fb556). See [CONTEXT.md](CONTEXT.md) for the setup and open questions.
 
 ## December 20, 2026
 
-Qwen4 NVFP4 selected the correct answer on **200 of 231 public decisions (86.58%)** by scoring the allowed digits. The [decision study](docs/DECISION-RESULTS.md) compares five self-hosted configurations on the same items. Intern-Decision-0.8B had the lowest median latency at 56.2 ms. In a separate test with 200 photos, its left/right localization accuracy rose from 53% without the photo to 86% with it.
+### Same-runtime generation
+
+On one Thor, Qwen4 generated **38.46 tok/s** at concurrency one and **115.73 tok/s** at concurrency four. Both checkpoints ran on the same patched SGLang image with speculation off. All 24 paired batches had identical input token IDs. Each request used 512 input tokens and generated 256.
+
+| Model | C1 tok/s | C2 tok/s | C4 tok/s |
+|---|---:|---:|---:|
+| Qwen4-35B-A3B NVFP4 | 38.46 | 68.09 | 115.73 |
+| Qwen3.8 Flash Next FP4 Local | 22.12 | 43.65 | 65.74 |
+
+The [matched protocol, batch ranges and first-token times](docs/MATCHED.md) cover one start per model. These figures describe the two checkpoints in this configuration. The variable-length chat runs below use a different protocol.
+
+The [decision-on-thor study](https://github.com/1eedaegon/decision-on-thor) covers fixed-choice accuracy, in-process latency and an image ablation. Its measurements are independent of the chat servers below.
+
+### DFlash2 chat and tools
 
 Qwen4 DFlash2 processed 131,072 input tokens on one Thor. The first token took 38.19 seconds and the full 128-token reply took 40.33 seconds. Tool Eval scored **86/100** across 88 scenarios, including 27/38 points on Hard Mode.
 
