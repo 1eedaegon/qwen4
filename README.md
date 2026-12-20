@@ -1,8 +1,19 @@
 # Qwen4-35B-A3B on Jetson AGX Thor
 
-**This repository became public on December 20, 2026 (KST).** It covers response time and coding accuracy on one Jetson AGX Thor. The first measurements come from [the December 7 comparison](https://github.com/1eedaegon/qwen3.8-vs-glm5.3/tree/b0a7e9c1782e8311910848a28fa342b4667fb556). See [CONTEXT.md](CONTEXT.md) for the setup and open questions.
+## At a glance
+
+One Jetson AGX Thor, one request at a time. Each request reads 512 tokens and generates 256 with speculative decoding off.
+
+| Model | Weights | First token | Full reply | Output speed |
+|---|---:|---:|---:|---:|
+| Qwen4-35B-A3B NVFP4 | 46.88 GB | **157 ms** | **6.67 s** | **38.46 tok/s** |
+| Qwen3.8 Flash Next FP4 Local | 102.19 GB | 382 ms | 11.99 s | 22.12 tok/s |
+
+**Coding accuracy** on HumanEval+ was 144/164 (87.8%) for Qwen4 without drafting and 146/164 (89.0%) with DFlash2. Qwen3.8 with MTP3 scored 153/164 (93.3%). These are separate coding runs. For classification and image decisions see [decision-on-thor](https://github.com/1eedaegon/decision-on-thor).
 
 ## December 20, 2026
+
+**This repository became public on December 20, 2026 (KST).** The first measurements come from [the December 7 comparison](https://github.com/1eedaegon/qwen3.8-vs-glm5.3/tree/b0a7e9c1782e8311910848a28fa342b4667fb556). See [CONTEXT.md](CONTEXT.md) for the setup and open questions.
 
 ### Same-runtime generation
 
@@ -15,7 +26,7 @@ On one Thor, Qwen4 generated **38.46 tok/s** at concurrency one and **115.73 tok
 
 The [matched protocol, batch ranges and first-token times](docs/MATCHED.md) cover one start per model. These figures describe the two checkpoints in this configuration. The variable-length chat runs below use a different protocol.
 
-The [decision-on-thor study](https://github.com/1eedaegon/decision-on-thor) covers fixed-choice accuracy, in-process latency and an image ablation. Its measurements are independent of the chat servers below.
+The summary uses median time to first generated token and median end-to-end time for six single-request batches. Output speed divides total generated tokens by total batch time. Weight size sums the 11 Qwen4 or 21 Qwen3.8 safetensors files in decimal GB, excluding runtime buffers, caches and draft models. The optional DFlash2 weights add 0.79 GB.
 
 ### DFlash2 chat and tools
 
@@ -60,7 +71,7 @@ python -m pip install -e '.[test]'
 python -m pytest -q --cov
 ```
 
-Coverage measures the five benchmark and evaluation modules listed in [pyproject.toml](pyproject.toml). The tests use fixtures and require no model server.
+Coverage measures the six benchmark and evaluation modules listed in [pyproject.toml](pyproject.toml). The tests use fixtures and require no model server.
 
 ## Measure an existing server
 
