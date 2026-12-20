@@ -12,10 +12,15 @@ I ran Qwen4 NVFP4 with DFlash2 block 8 on one Jetson AGX Thor. The server had fo
 | Thinking off | 1 | 109.81 | 6/10 | 4 | 0 |
 | Thinking off | 2 | 148.84 | 8/20 | 12 | 0 |
 | Thinking off | 4 | 227.16 | 18/40 | 22 | 0 |
+| Thinking off, repeat | 1 | 83.68 | 6/10 | 4 | 0 |
+| Thinking off, repeat | 2 | 139.14 | 8/20 | 12 | 0 |
+| Thinking off, repeat | 4 | 226.60 | 18/40 | 22 | 0 |
 
 A completed request returned text and stopped before its output cap. Some truncated replies contained only reasoning. Those replies count toward throughput and appear in both of the last two columns. No grader checked the answers. C1 uses category-specific caps, and the prompt mix expands with concurrency.
 
 [NemoClaw-Thor](https://github.com/pastoriomarco/NemoClaw-Thor/blob/a3b90206d48b566d868dc7d36a2d2cf95d038e5c/serving/docs/QWEN38-FLASH-NEXT-FP4-LOCAL-THOR.md) reports 64.5, 83.7 and 125.8 tok/s for Qwen3.8 R8b at C1, C2 and C4. The models, serving stacks and timing methods differ. The comparison shows which tests both systems ran.
+
+Both thinking-off runs exceeded the published R8b throughput at all three concurrency levels. The [repeat](analysis-assets/20261220-repeat.json) used a fourth fresh start, the same prompt file, two passes and the same caps. It produced 7,179, 7,094 and 13,870 output tokens respectively. C1 dropped from 109.81 to 83.68 tok/s while C4 changed by less than 1 tok/s. The earlier Tool Eval result of 86/100 remains below R8b's 91–92. Only the fixed probe, thinking-off chat and [decision workload](DECISION-RESULTS.md) ran on this start.
 
 ## Exact input lengths
 
@@ -51,4 +56,4 @@ Tool Eval reported **86/100** in one run with thinking disabled. Five of the sev
 
 With 512 input and 256 output tokens, the median end-to-end rates were **47.80, 93.99 and 65.30 tok/s**. Their equal-weight mean was 69.03 tok/s. Each start had two warmups and three measured requests.
 
-The default sgbench run used the first start and the thinking-off run used the second. The fixed probe also ran faster on the second start. The experiment cannot separate the effect of thinking from variation between starts. Only the fixed probe ran on all three starts.
+The default sgbench run used the first start and the first thinking-off run used the second. The fourth start returned **78.21 tok/s** on the fixed probe, with median first-token latency of 0.210 s. The original three-start mean above excludes this follow-up. The experiment cannot separate the effect of thinking from variation between starts.

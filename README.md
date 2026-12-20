@@ -1,17 +1,20 @@
 # Qwen4-35B-A3B on Jetson AGX Thor
 
-I’m testing how input length and speculative decoding affect response time and coding accuracy on a single Thor. The first measurements come from [the December 7 comparison](https://github.com/1eedaegon/qwen3.8-vs-glm5.3/tree/b0a7e9c1782e8311910848a28fa342b4667fb556). See [CONTEXT.md](CONTEXT.md) for the setup, open questions and next run.
+**This repository became public on December 20, 2026 (KST).** It covers response time, coding accuracy and local decision models on one Jetson AGX Thor. The first measurements come from [the December 7 comparison](https://github.com/1eedaegon/qwen3.8-vs-glm5.3/tree/b0a7e9c1782e8311910848a28fa342b4667fb556). See [CONTEXT.md](CONTEXT.md) for the setup and open questions.
 
 ## December 20, 2026
+
+Qwen4 NVFP4 selected the correct answer on **200 of 231 public decisions (86.58%)** by scoring the allowed digits. The [decision study](docs/DECISION-RESULTS.md) compares five self-hosted configurations on the same items. Intern-Decision-0.8B had the lowest median latency at 56.2 ms. In a separate test with 200 photos, its left/right localization accuracy rose from 53% without the photo to 86% with it.
 
 Qwen4 DFlash2 processed 131,072 input tokens on one Thor. The first token took 38.19 seconds and the full 128-token reply took 40.33 seconds. Tool Eval scored **86/100** across 88 scenarios, including 27/38 points on Hard Mode.
 
 | sgbench setting | C1 tok/s | C2 tok/s | C4 tok/s | Completed replies |
 |---|---:|---:|---:|---:|
 | Server default | 72.83 | 114.31 | 186.45 | 23/70 |
-| Thinking off | 109.81 | 148.84 | 227.16 | 32/70 |
+| Thinking off, first run | 109.81 | 148.84 | 227.16 | 32/70 |
+| Thinking off, fresh start | 83.68 | 139.14 | 226.60 | 32/70 |
 
-The default run spent the entire output budget on reasoning in 32 requests. With thinking off, all 70 returned text, but 38 still hit the cap. The two runs used separate server starts. The same fixed probe varied across starts, so the speed difference cannot be attributed to thinking alone.
+The default run spent the entire output budget on reasoning in 32 requests. In each thinking-off run all 70 returned text, but 38 hit the cap. Each row used a separate server start. The same fixed probe varied across starts, so the speed difference cannot be attributed to thinking alone.
 
 See [Thor results](docs/THOR-RESULTS.md) for llama-benchy, response times and restart variation, or [the protocol](docs/THOR-COMPARISON-PLAN.md) for settings and prompt sources.
 

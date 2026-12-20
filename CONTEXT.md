@@ -2,6 +2,8 @@
 
 ## December 20
 
+The [decision study](docs/DECISION-RESULTS.md) records a fourth Qwen4 DFlash2 start, a repeat of the thinking-off workload and local text and image evaluations. The [repeat measurements](docs/analysis-assets/20261220-repeat.json) are separate from the original three-start summary. The repository became public on December 20 in Korea.
+
 The [Thor follow-up](docs/THOR-RESULTS.md) covers concurrent chat, exact inputs through 131,072 tokens, llama-benchy, Tool Eval and three fresh starts of Qwen4 DFlash2. The [protocol](docs/THOR-COMPARISON-PLAN.md) records how to change the December 7 launch arguments. Only the fixed 512-input, 256-output probe ran on all three starts. Each thinking setting ran on a separate start, so timing differences between them can include startup variation.
 
 ## December 7
