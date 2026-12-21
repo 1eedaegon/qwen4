@@ -1,5 +1,7 @@
 # Qwen4-35B-A3B on Thor, December 20, 2026
 
+For a direct comparison with Qwen3.8, see the [same-runtime fixed-length run](MATCHED.md). The rest of this page covers separate DFlash2 experiments.
+
 I ran Qwen4 NVFP4 with DFlash2 block 8 on one Jetson AGX Thor. The server had four request slots and a shared budget of 139,264 tokens. The [protocol](THOR-COMPARISON-PLAN.md) lists the settings and workload revisions. The [measurements](analysis-assets/20261220-thor.json) include individual timings for the restart and llama-benchy tests.
 
 ## Concurrent chat requests
@@ -12,10 +14,15 @@ I ran Qwen4 NVFP4 with DFlash2 block 8 on one Jetson AGX Thor. The server had fo
 | Thinking off | 1 | 109.81 | 6/10 | 4 | 0 |
 | Thinking off | 2 | 148.84 | 8/20 | 12 | 0 |
 | Thinking off | 4 | 227.16 | 18/40 | 22 | 0 |
+| Thinking off, repeat | 1 | 83.68 | 6/10 | 4 | 0 |
+| Thinking off, repeat | 2 | 139.14 | 8/20 | 12 | 0 |
+| Thinking off, repeat | 4 | 226.60 | 18/40 | 22 | 0 |
 
 A completed request returned text and stopped before its output cap. Some truncated replies contained only reasoning. Those replies count toward throughput and appear in both of the last two columns. No grader checked the answers. C1 uses category-specific caps, and the prompt mix expands with concurrency.
 
 [NemoClaw-Thor](https://github.com/pastoriomarco/NemoClaw-Thor/blob/a3b90206d48b566d868dc7d36a2d2cf95d038e5c/serving/docs/QWEN38-FLASH-NEXT-FP4-LOCAL-THOR.md) reports 64.5, 83.7 and 125.8 tok/s for Qwen3.8 R8b at C1, C2 and C4. The models, serving stacks and timing methods differ. The comparison shows which tests both systems ran.
+
+The [repeat](analysis-assets/20261220-repeat.json) used a fourth fresh start, the same prompt file, two passes and the same caps. It produced 7,179, 7,094 and 13,870 output tokens respectively. C1 dropped from 109.81 to 83.68 tok/s while C4 changed by less than 1 tok/s. The two C1 runs alone differ by 24%. Comparing either run directly with R8b would conflate runtime, model and speculation effects.
 
 ## Exact input lengths
 
@@ -51,4 +58,4 @@ Tool Eval reported **86/100** in one run with thinking disabled. Five of the sev
 
 With 512 input and 256 output tokens, the median end-to-end rates were **47.80, 93.99 and 65.30 tok/s**. Their equal-weight mean was 69.03 tok/s. Each start had two warmups and three measured requests.
 
-The default sgbench run used the first start and the thinking-off run used the second. The fixed probe also ran faster on the second start. The experiment cannot separate the effect of thinking from variation between starts. Only the fixed probe ran on all three starts.
+The default sgbench run used the first start and the first thinking-off run used the second. The fourth start returned **78.21 tok/s** on the fixed probe, with median first-token latency of 0.210 s. The original three-start mean above excludes this follow-up. The experiment cannot separate the effect of thinking from variation between starts.
